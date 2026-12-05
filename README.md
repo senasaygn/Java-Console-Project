@@ -12,8 +12,7 @@ Projede aşağıdaki veri yapıları yer almaktadır:
 * Agac.java – Ağaç veri yapısı işlemleri.
 * HashTablosu.java – Hash tablosu işlemleri.
 
-## Uygulamanın
-Çalıştırılması
+## Uygulamanın Çalıştırılması
 
 1. Projeyi IntelliJ IDEA ile açın.
 2. Main.java dosyasını bulun.
